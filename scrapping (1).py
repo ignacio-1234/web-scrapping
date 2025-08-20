@@ -4,6 +4,11 @@ import gspread
 from bs4 import BeautifulSoup
 from google.oauth2.service_account import Credentials
 
+import os
+from dotenv import load_dotenv
+
+load_dotenv()
+
 API_KEY = "AIzaSyCHGYgUjIKd651iXYyu8gy1T630Vn3LyA0"
 LOCATION = "-33.4489,-70.6693"  # Santiago
 RADIUS = 5000  # metros
@@ -51,18 +56,30 @@ def extraer_emails(website_url):
 
 # Guardar en Google Sheets
 def guardar_sheet(data):
+    import os
+    from google.oauth2.service_account import Credentials
+    import gspread
+
+    # Cargar ruta desde variable de entorno
+    cred_path = os.getenv("GOOGLE_CREDENTIALS_PATH")
+
+    if not cred_path or not os.path.exists(cred_path):
+        raise FileNotFoundError(f"Archivo de credenciales no encontrado: {cred_path}")
+
     scope = [
         "https://www.googleapis.com/auth/spreadsheets",
         "https://www.googleapis.com/auth/drive"
     ]
 
-    creds = Credentials.from_service_account_file("credenciales.json", scopes=scope)
-    client = gspread.authorize(creds)
+    # Crear objeto de credenciales
+    creds = Credentials.from_service_account_file(cred_path, scopes=scope)
 
+    # Autorizar cliente de Google Sheets
+    client = gspread.authorize(creds)
     sheet = client.open("email").sheet1
 
+    # Guardar cada fila en la hoja
     for item in data:
-        # Si hay varios correos, los uno en un string separados por coma
         correos = ", ".join(item.get("email", [])) if item.get("email") else ""
 
         fila = [
@@ -70,9 +87,10 @@ def guardar_sheet(data):
             correos,
             item.get("website", ""),
             item.get("name", ""),
-            item.get("phone",""),
+            item.get("phone", ""),
             item.get("address", "")
         ]
+
         sheet.append_row(fila)
 
 def main():
