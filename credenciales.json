@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "webscrapping-469422",
+  "private_key_id": "276e78f545bb35aa7eed262ae238cf888f020199",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvwIBADANBgkqhkiG9w0BAQEFAASCBKkwggSlAgEAAoIBAQDsB4AuL9Oy+cXw\nzsLCnhfJD+FpcMUUu/zGu6wN6DJrv81JJ6IELT+Xu1zacLzqOuWHuWDyBiTmJ82c\n5MuK0vh/6fNqxdvhhgyXxN9XApK7KqcTRMDj1Pwic86s4rH0JTJmZR/hPhFlfaq8\n5xEYuERTgJ5uYeq7SobWxocscnviCoTZfX6t3pzRLPEZi4AJrc9lX+1oG8BurA/3\nP2gPvs7UiT/GL/oqUm5R6RG7ZL3TJ7SOIcFLsST9/dB9/nEG8nHZvxKKePCcy/zO\nR5scowqIFbEp9O8d24CsFMg+VMwoJOUHPv2V6V+HvSZdA192lAf7Eqzh7nyIiHXU\nBs21dOSHAgMBAAECggEAZFrYFEs/jrSGhdnTk14WrOV0qRlKooM/edwnzo3wikG1\n7inMyEvY4xHF7BbNLCY4m5mlb6JPJBC+arwZEwCaqgB1/+r6j4woZItPjrZIXw5G\nlXnBLd3MCnYE5RtKII2EPWc3w9RZHzbsVn9ElKccXgis1DAL1vBcHouww6Q1qiiP\nxZ+ugHjo5HB97L4x+mUeCAs7F7+jqdi8WH9HBha2pMgnl5h1OW9WkB2u0lV5Vsty\n5MII91TgRGvCEpP62/ygIsqrGvnTI+eqz3o0i+nmDP/ayzgObZVYIiroOS4Bs+aL\nOHS1yWYRHiFSF6FySa6GAsIDGVJlyJJebxrfBH306QKBgQD2Ogbn1oUW75n6JFOu\n67FzGzNpsZLdZ9PlbrJPdQ+CR85o3xQBOGw0levnKjzucEcpLRuTfiElLMW2FK4M\nTgGfOK56DpkfsvCRS4TvmzcOWZ5KiyYk6Y4txv3Wng6lwExvdAE7TA+3Nb/qYNfw\n0c5cExH0ToqBT4vWicQsliw+pQKBgQD1ZdsKVzZzx3z8VIicen/hPqaZ79sW9Q3t\ndtnZmGr+uIbfnU70H2Xq80i9iKLktQfU4i2C+56AE4zXRxwa9+Cf6+ME5ULAXrN6\nEjME+A0qMROQ48bwJoqyU4mFvZQ0hJlcXZkdHvA5wEblFY7Y3UQEHAnkHqnIy2tf\nkEqHej76uwKBgQCJXphJscnwoN5Dyw6Q8Ve/wzYsynAIbAuw3dBHOiTb51nF8mcD\nw0nDEL1a65qw4B0jYNIYuG6fgdoQGnt7y+1lukbFO+273KYQOZTB5NOTgvYn2nf+\ncfrrmTA3E1lSqfU63Ppu7aF68lbO2RbAeRzrC4yhw0vMlueKWrQCuAmZLQKBgQCV\nXWPPjXn1Ss0GgSWNqPpBTXL2a4n9FTde/GJpEV6+n+5oGUW/TYUpVt9Fje8oKhAU\nQX7WJPU6m6u0NPIkcA/nBxrtFeZlVL8FZCJtudW5gpmYLSwfbDYriLFCGDwnIzZ9\ng/L4SKaLYD9GnLKPyU3m+nICya8qKra2OgtDHuNKlQKBgQDwzTQxSKTM5fpib+Yv\new9E0czx/xRRH8jqk3fSIM6qZwjAc+UANwxwpxygp5ytwUcw6NyCZRVF+zThTLQy\nAavNzhetVyMVLNL5HKXxBPUgtyOGBwV5CjE4tF2OwKeh/ZhCaqYWqNw5F33LN6VW\nZlqnkU7ZPIwhtLq229rVUWwjTQ==\n-----END PRIVATE KEY-----\n",
+  "client_email": "python-sheets-bot@webscrapping-469422.iam.gserviceaccount.com",
+  "client_id": "117669144534179765570",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/python-sheets-bot%40webscrapping-469422.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
